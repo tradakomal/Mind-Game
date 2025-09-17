@@ -1,0 +1,64 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  /* background: linear-gradient(to right, #fbc2eb, #a6c1ee); */
+  /* min-height: 100vh; */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 20px;
+  background: #f1e7d5;
+}
+
+h1 {
+  color: #938978;
+  font-size: 2rem;
+  margin-bottom: 20px;
+  text-align: center;
+  text-shadow: 1px 1px 3px rgba(0,0,0,0.2);
+}
+
+/* Game board layout */
+.game-board {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 600px;
+  margin: auto;
+}
+
+.new-game-btn {
+  padding: 10px 20px;
+  margin-bottom: 20px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: white;
+  background-color: #1cc88a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.new-game-btn:hover {
+  background-color: #17a673;
+  transform: scale(1.05);
+}
+
+/* Responsive for small screens */
+@media (max-width: 600px) {
+  .card {
+    width: 60px;
+    height: 80px;
+    margin: 5px;
+  }
+
+  .scoreboard {
+    font-size: 1rem;
+  }
+}

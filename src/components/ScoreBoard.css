@@ -1,0 +1,28 @@
+.scoreboard {
+  display: flex;
+  justify-content: space-around !important;
+  column-gap: 5rem;
+  align-items: center;
+  margin: 20px 0;
+  padding: 10px;
+  background-color: #818181;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #1f1f1f;
+}
+
+.scoreboard div {
+  padding: 5px 15px;
+  border-radius: 8px;
+  background-color: #948979;
+  color: white;
+  transition: all 0.3s;
+}
+
+.scoreboard div:hover {
+  background-color: #888074;
+  transform: scale(1.05);
+  cursor: default;
+}

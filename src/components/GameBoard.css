@@ -1,0 +1,110 @@
+/* Full container */
+.game-container {
+  display: flex;
+  height: 85vh;
+  width: 90vw;         
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #393E46, #948979);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  overflow: hidden;
+}
+
+/* Side Drawer */
+.drawer {
+  width: 280px;
+  min-width: 260px;
+  background: rgba(0, 0, 0, 0.4);
+  padding: 20px;
+  overflow-y: auto;
+  border-right: 2px solid rgba(255, 255, 255, 0.15);
+  height: 100%;
+}
+
+
+.drawer h2 {
+  font-size: 1.5rem;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.drawer input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: none;
+  margin: 10px 0;
+  font-size: 1rem;
+}
+
+.start-btn {
+  width: 100%;
+  padding: 10px;
+  background: #948979;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  margin-bottom: 3rem;
+}
+
+.start-btn:hover {
+  background: #7b6d62;
+}
+
+.history {
+  margin-top: 15px;
+}
+
+.history-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  transition: 0.3s;
+}
+
+.history-item:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Main Game Area (full stretch) */
+.main-game {
+  flex: 1;                          /* 🔹 Take all remaining width */
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  padding: 30px;
+  height: 100%;
+  overflow-y: auto;
+}
+
+/* Game Board Grid */
+.game-board {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 20px;
+  width: 100%;                      /* 🔹 Full available width */
+  max-width: 1200px;                /* optional: prevent too large on ultra-wide */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .game-container {
+    flex-direction: column;
+  }
+  .drawer {
+    width: 100%;
+    border-right: none;
+    border-bottom: 2px solid rgba(255, 255, 255, 0.2);
+  }
+  .main-game {
+    padding: 10px;
+  }
+}
